@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    
+    <script>   
+
+      function changeImage() {
+      document.getElementById("flower").src =
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd_R4FqbPufQpdk_uNfn7PuE6uQ9lfQ704Pw&s";
+    }
+    function changeText() {
+      document.getElementById("text").innerHTML =
+        "This is a demo paragraph changed by Try it button!";
+    }
+
+
+    function tryIt() {
+      document.getElementById("para").innerHTML =
+        "Lotus is the prettiest flower.";
+    }
+    </script>
+
+    
+
+  <!-- // document.getElementById("Jamun").innerHTML = "Lotus is the prettiest flower."; -->
+
+</head>
+
+<body>
+
+<!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd_R4FqbPufQpdk_uNfn7PuE6uQ9lfQ704Pw&s"> -->
+
+    <h2>Demo JavaScript in Head</h2>
+    <img id="flower"
+     src="https://thumbs.dreamstime.com/b/flowers-4929984.jpg"
+     width="150">
+<button onclick="changeImage()">Click Me</button> <br> 
+<p>Lotus is the prettiest flower</p>
+
+<p id="text">A Paragraph.</p> 
+<button type="button" onclick="myFunction()">Try it</button> 
+
+<p id="para">Demo paragraph.</p> 
+<button onclick="tryIt()">Try it</button>
+ <button type="button" onclick="window.alert('your computer is hacked')">
+  Alert
+</button> 
+<button onclick="window.print()">Print this page</button>
+
+<!-- // const x = 8;
+// const y = 9;
+// const z = x - y;
+// let x = 5;
+// x++;
+// let z = x; Arithmetic operator 
+// let x = 5;
+// x += 10;
+// let z=x; Assigtnment operator
+// let age = 13;
+// document.getElementById("Jamun").innerHTML = "The value of z is " + z;
+
+
+//  let text = "You can Not drive!";
+//  if (age >= 18) {
+//    text = "You can drive!";
+//  }if class
+// document.getElementById("Jamun").innerHTML = text;
+
+
+
+// const hour = new Date().getHours(); 
+// let greeting;
+
+// if (hours - 18) {
+//   greeting = "Good day";
+// } else {
+//   greeting = "Good evening";
+// } if else
+// document.getElementById("Jamun").innerHTML = greeting; -->
+
+<!-- <p id="greet"></p>
+<script>
+
+const time = new Date().getHours();
+let greeting;
+if (time < 10) {
+  greeting = "Good morning";
+} else if (time < 20) {
+  greeting = "Good day";
+} else {
+  greeting = "Good evening";
+}
+document.getElementById("Jamun").innerHTML = greeting;
+
+let day;
+let date = new Date().getDay();
+
+ 
+switch (date) {
+  case 0:
+    day = "Sunday";
+    break;
+  case 1:
+    day = "Monday";
+    break;
+  case 2:
+    day = "Tuesday";
+    break;
+  case 3:
+    day = "Wednesday";
+    break;
+  case 4:
+    day = "Thursday";
+    break;
+  case 5:
+    day = "Friday";
+    break;
+  case  6:
+    day = "Saturday";
+}
+
+
+document.getElementById("Jamun").innerHTML = "Today is " + day; -->
+<!-- </script> -->
+
+<!-- <p id="Jamun"></p>
+
+<script>
+// Function to compute the product of p1 and p2
+function myFunction(p1, p2) {
+  return p1 * p2;
+}
+
+let result = myFunction(4, 3);
+document.getElementById("Jamun").innerHTML = "The result is: " + result;
+<button onclick="tryIt()">Try it</button>
+</script>
+
+
+</script>
+
+
+ <p id="Jamun"></p>
+<script>
+const x = function (a, b) {return a * b};
+document.getElementById("Jamun").innerHTML = x(4, 3);
+ </script>  -->
+
+<!-- <p id="Jamun"></p>
+<script>
+myFunction = (a, b) => a * b;
+
+let result = myFunction(4, 5);
+document.getElementById("Jamun").innerHTML = "The product is: " + result
+<script> -->
+  <!-- <p id="Jamun"></p>
+<script>
+  function Status(isOnline) {
+  if (isOnline) {
+    return "User is Online";
+  } else {
+    return "User is Offline";
+  }
+}
+
+// Example usage
+console.log(Status(true));   // User is Online
+console.log(Status(false));  // User is Offline
+</script> -->
+
+<p id="Jamun"></p>
+<script>
+function Status(isOnline) {
+  if (isOnline) {
+    return "User is Online";
+  } else {
+    return "User is Offline";
+  }
+}
+
+console.log(Status(true));
+console.log(Status(false));
+</script>
+
+<script>
+  fruits = ["Apple", "Banana", "Mango"];
+
+const names = fruits.map((name)=>{
+  document.write(name)
+})
+
+const soname = [...fruits,"Orange"];
+ 
+console.log(fruits[0]); 
+console.log(fruits[2]);
+</script>
+<iframe width="1000" height="572" src="https://www.youtube.com/embed/A5PiecCRnE0" title="JavaScript Promises in 8 Minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<video width="400" controls>
+  <source src="854695-hd_1920_1080_30fps.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<marquee behavior="scroll" direction="left">
+  <img src="https://i.pinimg.com/736x/df/3f/2b/df3f2be6daab17e1775b14a87cde8cc7.jpg" width="150">
+</marquee>
+
+  <audio src="calm-emotional-background-music-457039.mp3" controls></audio> 
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+</section>
+</body>
+</html>
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Position Examples</title>
+  <style>
+    body {
+      height: 2000px;
+      font-family: Arial;
+    }
+
+    .box {
+      width: 150px;
+      height: 80px;
+      color: white;
+      padding: 10px;
+      margin: 20px;
+    }
+
+    /* 1. STATIC (default) */
+    .static {
+      position: static;
+      background: gray;
+    }
+
+    /* 2. RELATIVE */
+    .relative {
+      position: relative;
+      top: 20px;
+      left: 30px;
+      background: blue;
+    }
+
+    /* Parent for absolute */
+    .parent {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      background: lightgray;
+      margin: 20px;
+    }
+
+    /* 3. ABSOLUTE */
+    .absolute {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: red;
+    }
+
+    /* 4. FIXED */
+    .fixed {
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      background: green;
+    }
+
+    /* 5. STICKY */
+    .sticky {
+      position: sticky;
+      top: 0;
+      background: purple;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box static">Static</div>
+
+  <div class="box relative">Relative</div>
+
+  <div class="parent">
+    Parent
+    <div class="box absolute">Absolute</div>
+  </div>
+
+  <div class="box sticky">Sticky (Scroll)</div>
+
+  <div class="box fixed">Fixed</div>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+    <link rel="stylesheet" href="js2.css">
+
+    <script>
+        function showDetails() {
+
+    
+
+            alert("Hi" + studentName);
+            
+
+            document.getElementById("result").innerHTML =
+                "Name : " + studentName + "<br>" +
+                "Roll No : " + rollNo + "<br>" +
+                "Course : " + course + "<br>" +
+                "Year : " + year + "<br>" +
+                "Is Student : " + isStudent;
+        }
+    </script>
+</head>
+</body>
+<div class="bg">
+    <h2>Student Details Page</h2>
+
+    <script>
+        let studentName = "Jamun";
+        let rollNo = 20;
+        let course = "B.Tech AIDS";
+        let year = 3;
+        let isStudent = true;
+    </script>
+<p id="result"></p>
+<button onclick="showDetails()">Show Details</button>
+<button onclcik="window.print()">Print</button>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css">
+    </head>
+    <body>
+    <div class="bg">
+
+    <h2> Login Form </h2>
+      <!-- <img src="https://i.pinimg.com/736x/2e/cf/06/2ecf067a2069128f44d75d25a32e219e.jpg" alt="Image"style= "width:50px" id="Jamun"> -->
+
+      <form >
+
+  <label>Email id:</label><br>
+  <input type="text" id="email"><br>
+  <label>Password:</label><br>
+  <input type="text" id="password"><br>
+  <input type="button" value="Login" onclick="loginCheck()">
+
+  <p id="msg"></p>
+      </div>
+
+  <!-- <p id="Jamun">JavaScript can change HTML content.</p>
+//   <button onclick="document.getElementById('Jamun').src='download (2).jpg'"alt="Image"style= "width:50px" id="Jamun" >Click Me!</button> -->
+//   <!-- <script>
+        <p id="Jamun"></p>
+
+// document.getElementById("Jamun").innerHTML = "My First JavaScript";
+// </script> 
+// <h2>Demo JavaScript in Head</h2>
+// <p id="Jamun">A Paragraph.</p>
+
+// <button type="button" onclick="myFunction()">Try it</button> 
+// <button type="button" onclick="window.alert('your computer is hacked ');
+// ">Try it</button>
+// <button onclick="window.print()">Print this page</button>
+// <script>
+// const x = 8;
+// const y = 9;
+// const z = x + y;
+
+// document.getElementById("Jamun").innerHTML = "The value of z is " + z;
+</script>  --> 
+    <script>
+function loginCheck() {
+
+    
+    let adminEmail = "jamunadevisatheesh04@gmail.com";
+    let adminPassword = "Jamuna24";
+
+
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let msg = document.getElementById("msg");
+
+if (email === "" || password === "") {
+    msg.style.color = "red";
+    msg.innerHTML = "PLEASE ENTER EMAIL AND PASSWORD";
+}
+
+else if (password.length < 6) {
+    msg.style.color = "red";
+    msg.innerHTML = "PASSWORD MUST BE AT LEAST 6 CHARACTERS";
+}
+
+else if (email === adminEmail && password === adminPassword) {
+    msg.style.color = "green";
+    msg.innerHTML = "LOGIN SUCCESSFUL";
+}
+
+else {
+    msg.style.color = "red";
+    msg.innerHTML = "INVALID EMAIL OR PASSWORD";
+}
+
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BARBOUR Salon Booking</title>
+<link rel="stylesheet" href="barbour.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+  <div class="logo">BARBOUR</div>
+  <ul>
+    <li><a onclick="showPage('home')">Home</a></li>
+    <li><a onclick="showPage('services')">Services</a></li>
+    <li><a onclick="showPage('men')">Men</a></li>
+    <li><a onclick="showPage('women')">Women</a></li>
+    <li><a onclick="showPage('pricing')">Pricing</a></li>
+    <li><a onclick="showPage('booking')">Booking</a></li>
+    <li><a onclick="showPage('contact')">Contact</a></li>
+  </ul>
+</nav>
+
+
+<section id="home" class="page active hero">
+  <h1>BARBOUR</h1>
+  <p class="tagline">Premium Salon for Men & Women</p><br>
+  <p class="sub">Modern styles • Expert stylists • Easy booking</p><br>
+  <div class="hero-btns">
+    <button onclick="showPage('men')">Men Styles</button>
+    <button onclick="showPage('women')">Women Styles</button>
+  </div>
+</section>
+
+
+<section id="services" class="page">
+  <h2>Our Services</h2><br>
+  <p>We offer a variety of services to suit your style. Book your appointment today!</p><br>
+  <div class="service-grid">
+    <div class="service-card">
+      <h4>Haircut</h4>
+      <p>30 mins • ₹299 onwards</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="service-card">
+      <h4>Beard Trim</h4>
+      <p>20 mins • ₹199 onwards</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="service-card">
+      <h4>Hair Coloring</h4>
+      <p>45 mins • ₹799 onwards</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="service-card">
+      <h4>Hair Spa</h4>
+      <p>60 mins • ₹999 onwards</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="service-card">
+      <h4>Smoothening</h4>
+      <p>90 mins • ₹1499 onwards</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+  </div>
+</section>
+
+
+<section id="men" class="page">
+  <h2>Men Styles</h2><br>
+  <div class="style-grid">
+    <div class="style-card" onclick="selectStyle('Fade Cut')">
+      <img src="https://images.unsplash.com/photo-1595475884562-073c30d45670">
+      <h3>Fade Cut</h3>
+      <button>Select Style</button>
+    </div>
+    <div class="style-card" onclick="selectStyle('Undercut')">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+      <h3>Undercut</h3>
+      <button>Select Style</button>
+    </div>
+    <div class="style-card" onclick="selectStyle('French Crop')">
+      <img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4">
+      <h3>French Crop</h3>
+      <button>Select Style</button>
+    </div>
+    <div class="style-card" onclick="selectStyle('Beard Styling')">
+      <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004">
+      <h3>Beard Styling</h3>
+      <button>Select Style</button>
+    </div>
+  </div>
+</section>
+
+<section id="women" class="page">
+  <h2>Women Styles</h2><br>
+  <div class="style-grid">
+    <div class="style-card" onclick="selectStyle('Layer Cut')">
+      <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3">
+      <h3>Layer Cut</h3>
+      <button>Select Style</button>
+    </div>
+    <div class="style-card" onclick="selectStyle('Bob Cut')">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+      <h3>Bob Cut</h3>
+      <button>Select Style</button>
+    </div>
+    <div class="style-card" onclick="selectStyle('Step Cut')">
+      <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702">
+      <h3>Step Cut</h3>
+      <button>Select Style</button>
+    </div>
+    <div class="style-card" onclick="selectStyle('Hair Spa')">
+      <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15">
+      <h3>Hair Spa</h3>
+      <button>Select Style</button>
+    </div>
+  </div>
+</section>
+
+
+<section id="pricing" class="page">
+  <h2>Pricing</h2><br>
+  <p>Check our premium services for Men & Women. Book your appointment today!</p><br>
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <h4>Haircut</h4>
+      <p>₹299</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="pricing-card">
+      <h4>Beard Trim</h4>
+      <p>₹199</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="pricing-card">
+      <h4>Hair Coloring</h4>
+      <p>₹799</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="pricing-card">
+      <h4>Hair Spa</h4>
+      <p>₹999</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+    <div class="pricing-card">
+      <h4>Smoothening</h4>
+      <p>₹1499</p>
+      <button onclick="showPage('booking')">Book Now</button>
+    </div>
+  </div>
+</section>
+
+
+<section id="booking" class="page">
+  <h2>Book Appointment</h2>
+  <p class="selected-style">Selected Style: <span id="chosenStyle">None</span></p>
+  <form onsubmit="bookNow(event)">
+    <input type="text" placeholder="Your Name" required>
+    <select required>
+      <option value="">Select Stylist</option>
+      <option>Ravi – Senior Stylist</option>
+      <option>Anu – Hair Expert</option>
+      <option>Kavya – Women Stylist</option>
+      <option>Manoj – Fade Expert</option>
+    </select>
+    <select required>
+      <option value="">Select Time</option>
+      <option>09:00 AM</option>
+      <option>10:00 AM</option>
+      <option>11:00 AM</option>
+      <option>12:00 PM</option>
+      <option>01:00 PM</option>
+      <option>02:00 PM</option>
+    </select>
+    <button>Confirm Booking</button>
+  </form>
+</section>
+
+
+<section id="contact" class="page">
+  <h2>Contact Us</h2>
+
+  <!-- Location Info -->
+  <div class="location">
+    <h3>Our Location</h3>
+    <p>BARBOUR Salon, 123 MG Road, Chennai, Tamil Nadu, India</p>
+  </div>
+
+  <!-- Google Map Embed -->
+  <div class="map">
+    <h3>Find Us Here</h3>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.1234567890!2d80.2510!3d13.0827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5267d0bfaedc1f%3A0xabcdef1234567890!2sBARBOUR%20Salon!5e0!3m2!1sen!2sin!4v1234567890" 
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+
+  <!-- Contact Form -->
+  <form onsubmit="sendMsg(event)">
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Send Message</button>
+  </form>
+</section>
+
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+let selectedStyle="None";
+function selectStyle(style){
+  selectedStyle=style;
+  document.getElementById("chosenStyle").innerText=style;
+  showPage('booking');
+}
+function bookNow(e){
+  e.preventDefault();
+  alert("Booking Confirmed 🎉\nStyle: "+selectedStyle);
+}
+function sendMsg(e){
+  e.preventDefault();
+  alert("Message Sent ✅");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+body{
+    
+    text-align: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSigFd1ZMWUZWYdYFs7lM6LCZjOYkDFG6FFQw&s);
+     background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    line-height: 30px;
+     text-transform: uppercase;
+     color:brown;
+     background-attachment: scroll;
+  }
+  button {
+    padding: 6px;
+    margin-top: 10px;
+  }
+div{
+    background-color: bisque;
+ width: 300px;
+height: 300px;
+position:fixed;
+left: 500px;
+opacity: 0.5;
+padding:25px;
+margin-top: 120px;
+border-radius: 15%;
+}

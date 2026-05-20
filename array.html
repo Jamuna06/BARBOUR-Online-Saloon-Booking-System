@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>List Example with Separator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+
+    label {
+      display: block;
+      cursor: pointer;
+      color: blue;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 5px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+
+<label onclick="showList('fruits')">Fruits</label>
+<ul id="fruits"></ul>
+
+<label onclick="showList('colors')">Colors</label>
+<ul id="colors"></ul>
+
+<label onclick="showList('vegetables')">Vegetables</label>
+<ul id="vegetables"></ul>
+
+<script>
+  
+  const data = {
+    fruits: "Banana,Apple,Orange",
+    colors: "Red,Blue,Green",
+    vegetables: "Carrot,Potato,Tomato"
+  };
+
+  function showList(type) {
+    
+    let arr = data[type].split(",");
+
+    let ul = document.getElementById(type);
+    ul.innerHTML = ""; 
+
+    arr.map(item => ul.innerHTML += "<li>" + item + "</li>");
+  }
+</script>
+
+</body>
+</html>
+
+
+
+

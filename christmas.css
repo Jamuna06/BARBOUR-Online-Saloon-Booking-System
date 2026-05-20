@@ -1,0 +1,103 @@
+body { 
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+
+  background-image: url("https://i.pinimg.com/736x/76/18/fe/7618fe761344a9ba3d40386ba48ccf5d.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+/* background-image: linear-gradient(coral, salmon, orange, gold); */
+background-image: conic-gradient(from 45deg, lightgreen, skyblue, darkblue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  overflow: hidden;   
+}
+
+.snow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: radial-gradient(white 2px, transparent 2px);
+  background-size: 60px 60px;
+  animation: snowFall 6s linear infinite;
+
+}
+
+
+/* @keyframes snowFall {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 100vh;
+  }
+} */
+
+.container {
+  text-align: center;
+  padding: 40px;
+  z-index: 2;   
+}
+
+h1 {
+  font-size: 48px;
+  color: #ffdddd;
+  text-shadow:  black;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 26px;
+  color: #ffeaa7;
+  text-shadow:  black;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: auto;
+  text-shadow:  black;
+  
+        
+}
+
+button {
+  margin-top: 30px;
+  padding: 14px 35px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: hotpink;
+  color: black;
+  cursor: pointer;
+
+  position: relative; 
+  animation: myAnimation 2s infinite alternate;
+}
+
+
+@keyframes myAnimation {
+  from {
+    background-color: hotpink;
+    left: 0px;
+  }
+  to {
+    background-color: bisque;
+    left: 10px;
+  }
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  text-shadow:  black;
+}

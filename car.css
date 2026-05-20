@@ -1,0 +1,151 @@
+
+
+ body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+
+header{
+  position: fixed;
+  top: 0;
+  width: 90%;
+  padding: 18px 40px;
+  background: rgba(0,0,0,0.9);
+  z-index: 1000;
+}
+
+nav{
+  display: flex;
+  justify-content: flex-end;
+  gap: 25px;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover{
+  color: red;
+}
+
+
+.home{
+  height: 100vh;
+  padding-top: 160px;
+  text-align: center;
+  background: rgba(0,0,0,0.65);
+}
+
+.profile{
+  width: 220px;
+  margin-bottom: 20px;
+}
+
+.home h1{
+  font-size: 55px;
+  color: red;
+}
+
+
+.links a{
+  display: inline-block;
+  margin: 15px;
+  padding: 12px 30px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.links a:hover{
+  background: black;
+  transform: scale(1.1);
+}
+
+
+section{
+  padding: 120px 80px;
+  background: rgba(0,0,0,0.75);
+  
+}
+
+section h2{
+  text-align: center;
+  color: red;
+  margin-bottom: 25px;
+}
+
+section h3{
+  color: #ffb3b3;
+  
+}
+
+section p{
+  line-height: 1.8;
+}
+
+
+section ul{
+  margin-left: 40px;
+}
+
+section ul li{
+  margin-bottom: 10px;
+}
+
+
+.contact-form{
+  max-width: 420px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus{
+  outline: 2px solid red;
+}
+
+.contact-form button{
+  padding: 14px;
+  background: red;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover{
+  background: black;
+  letter-spacing: 1px;
+}
+
+
+footer{
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.95);
+  color: #ccc;
+}  
